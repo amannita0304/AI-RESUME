@@ -1,8 +1,11 @@
 const express = require("express");
+const cookieParser = require("cookie-parser")
 
 const app = express();
 
 app.use(express.json());   // must come first
+
+app.use(cookieParser());
 
 const authRouter = require("./routes/auth.routes");
 
